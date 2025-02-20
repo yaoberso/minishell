@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: yaoberso <yaoberso@student.42.fr>          +#+  +:+       +#+        */
+/*   By: nasdhn <nasdhn@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/20 11:18:59 by nasdhn            #+#    #+#             */
-/*   Updated: 2025/02/20 13:06:55 by yaoberso         ###   ########.fr       */
+/*   Updated: 2025/02/20 13:19:16 by nasdhn           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,11 @@
 
 int main()
 {
+	char *str;
 	while (1)
 	{
-		readline("minishell$ ");	
+		str = readline("minishell$ ");
+		printf("%s\n", str);
 	}
 	return (0);
 }
