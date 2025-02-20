@@ -1,31 +1,31 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_isprint.c                                       :+:      :+:    :+:   */
+/*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: marvin <marvin@student.42.fr>              +#+  +:+       +#+        */
+/*   By: nasdhn <nasdhn@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/10/01 13:23:19 by nasdhn            #+#    #+#             */
-/*   Updated: 2024/10/11 09:32:18 by marvin           ###   ########.fr       */
+/*   Created: 2025/02/20 11:18:59 by nasdhn            #+#    #+#             */
+/*   Updated: 2025/02/20 11:49:38 by nasdhn           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "minishell.h"
 
-int	ft_isprint(int c)
-{
-	if (!(c >= 32 && c <= 126))
-	{
-		return (0);
-	}
-	return (1);
-}
+// int main()
+// {
+// 	char	*input;
 
-/*
-#include <stdio.h>
-int main(void)
+// 	while (1)
+// 	{
+// 		input = readline("minishell$ ");
+// 	}
+// 	return (0);
+// }
+
+
+int main()
 {
-	char *str = "Bonjour";
-	printf("%i", ft_isprint(str));
+	printf("salut");
 	return (0);
-}*/
+}
