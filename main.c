@@ -3,15 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nas <nas@student.42.fr>                    +#+  +:+       +#+        */
+/*   By: nasdhn <nasdhn@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/20 11:18:59 by nasdhn            #+#    #+#             */
-/*   Updated: 2025/03/12 15:11:02 by nas              ###   ########.fr       */
+/*   Updated: 2025/03/13 11:56:20 by nasdhn           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "minishell.h"
 
+int val_ret = 0;
 
 int	main(int argc, char **argv, char **envp)
 {
