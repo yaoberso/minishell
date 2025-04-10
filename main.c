@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nasdhn <nasdhn@student.42.fr>              +#+  +:+       +#+        */
+/*   By: yaoberso <yaoberso@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/04/09 11:42:10 by nasdhn            #+#    #+#             */
-/*   Updated: 2025/04/10 12:10:20 by nasdhn           ###   ########.fr       */
+/*   Updated: 2025/04/10 12:43:39 by yaoberso         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -92,6 +92,8 @@ int	main(int argc, char **argv, char **envp)
 		free(input);
 		restore_signals();
 	}
+	free_content_cmd(cmd);
+	free_env(env_list);
 	return (0);
 }
 
