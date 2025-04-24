@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   env.c                                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: yann <yann@student.42.fr>                  +#+  +:+       +#+        */
+/*   By: yaoberso <yaoberso@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/10 13:35:09 by yaoberso          #+#    #+#             */
-/*   Updated: 2025/04/20 16:03:39 by yann             ###   ########.fr       */
+/*   Updated: 2025/04/24 11:25:39 by yaoberso         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,19 +34,12 @@ static int	check_arg(t_token *arg)
 
 void	ft_env(t_env *env, t_token *arg)
 {
-	t_env	*current;
-
 	if (check_arg(arg))
 	{
 		printf("env: %s: No such file or directory\n", arg->value);
 		ms_status(127);
 		return ;
 	}
-	current = env;
-	while (current)
-	{
-		printf("%s=\"%s\"\n", current->name, current->value);
-		current = current->next;
-	}
+	print_env(env, 0);
 	ms_status(0);
 }
